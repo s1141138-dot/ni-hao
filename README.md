@@ -1,21 +1,45 @@
-﻿# Horror Convenience Store Game Analysis
+﻿## 目錄結構
+- horror-shop.html - 主要遊戲檔案
 
-## Overview
-This directory contains a single HTML file that implements a horror-themed convenience store management game. The game features CRT screen effects, jump scares, customer interactions, and resource management.
+## horror-shop.html 功能分析
 
-## File Contents
+這是一個深夜便利店恐怖經營遊戲的 HTML 檔案，主要功能包括：
 
-### horror-shop.html
-A complete web-based horror game with the following features:
+### 畫面與視覺效果
+- 標題畫面：帶有血跡、閃爍標題和選單按鈕
+- 遊戲畫面：包含時間顯示、理性條、營收和天數統計
+- 商店內部：陳列架、冰箱、監視器、櫃檯等裝飾
+- 特效系統：
+  - CRT 螢幕效果（掃描線、 vignette）
+  - 螢幕閃爍、光線閃爍
+  - 血跡滴落效果
+  - 跳嚇效果（普通和強化版）
+  - 螢幕震動、扭曲
+  - 幽靈浮現、血跡文字
+  - 溫度驟降效果、靜電噪音
+  - 音效視覺化
 
-- **Size**: 90837 bytes
-- **Last Modified**: C:\Users\user\Desktop\abc\horror-shop.html.LastWriteTime
+### 角色系統
+- 人型客戶系統：
+  - 臉部：眼睛、鼻子、嘴巴（多種變體：正常、恐怖、發光、缺失、空洞等）
+  - 髮型：多種顏樣式和狀態（普通、亂髮、結塊、禿頭等）
+  - 軀體：不同服裝顏式和狀態（正常、破爛、無上衣等）
+  - 怪物變體：殭屍、食屍鬼、怪物等特殊外觀
+  - 動畫效果：出現、懸浮、顫抖、分裂、滴血等
 
-## Version Tracking
+### 遊戲機制
+- 時間系統：24:00 開始的營業時間
+- 理性條：影響遊戲狀態的重要資源
+- 營收系統：透過販賣商品賺取金錢
+- 天數計數：追蹤遊戲進行天數
+- 客戶互動：
+  - 打招呼（👋 打招呼）
+  - 結帳/販賣（💰 結帳）
+  - 拒絕客戶（🚫 拒絕）
+  - 特殊行動（🔮 特殊）
+- 庫存管理：麵包和飲料的庫存追蹤
 
-**Last Documentation Update**: 2026-04-20 15:45:41
-
-### Changes Since Last Commit:
-`diff
-A  FILE_ANALYSIS.md D  README.md A  horror-shop.html`
-
+### 語音與互動元素
+- 警告系統：危險時的全螢幕警告
+- 音效開關：控制背景音效
+- 語音對話框：客戶會說的各種訊息（低語、威脅等）
